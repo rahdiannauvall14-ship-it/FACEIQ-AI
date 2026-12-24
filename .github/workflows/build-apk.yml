@@ -32,8 +32,7 @@ jobs:
           packages: |
             platform-tools
             platforms;android-35
-            build-tools;35.0.0
-'
+            build-tools;35.0.0'
 
       - name: Extract project
         run: unzip -q FACEIQ_AI_Android_Web_Project.zip -d /tmp/faceiq
